@@ -41,34 +41,43 @@
   <sub>CSS · ★ 2</sub>
   <br>
 <h3><b>TECHNICAL PAYLOAD</b></h3>
-<h4>Frontend</h4>
-<div>
+<h4 align="center">Frontend</h4>
+<div align="center">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/HTML5.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/CSS3.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/Tailwind-CSS.svg">
 </div>
-<h4>Programming languages</h4>
-<div>
+<h4 align="center">Programming languages</h4>
+<div align="center">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/JavaScript.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/Java.svg">
 </div>
-<h4>Tools</h4>
-<div>
+<h4 align="center">FrameWorks</h4>
+<div align="center">
+<img width="50" src="https://icon.icepanel.io/Technology/png-shadow-512/Express.png">
+<img width="50" src="https://icon.icepanel.io/Technology/svg/Node.js.svg">
+</div>
+<h4 align="center">DataBases</h4>
+<div align="center">
+<img width="50" src="https://icon.icepanel.io/Technology/svg/MongoDB.svg">
+</div>
+<h4 align="center">Tools</h4>
+<div align="center">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/Visual-Studio-Code-%28VS-Code%29.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/IntelliJ-IDEA.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/Git.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/png-shadow-512/GitHub.png">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/Bootstrap.svg">
 </div>
-<h4>Future missions</h4>
-<div>
+<h4 align="center">Future missions</h4>
+<div align="center">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/TypeScript.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/React.svg">
-<img width="50" src="https://icon.icepanel.io/Technology/svg/MongoDB.svg">
+
 <img width="50" src="https://icon.icepanel.io/Technology/png-shadow-512/Next.js.png">
-<img width="50" src="https://icon.icepanel.io/Technology/png-shadow-512/Express.png">
+
 <img width="50" src="https://icon.icepanel.io/Technology/svg/PostgresSQL.svg">
-<img width="50" src="https://icon.icepanel.io/Technology/svg/Node.js.svg">
+
 <img width="50" src="https://icon.icepanel.io/Technology/svg/Docker.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/svg/Kubernetes.svg">
 <img width="50" src="https://icon.icepanel.io/Technology/png-shadow-512/Vercel.png">
@@ -76,10 +85,13 @@
 
 
 <br>
+  <div align = "center">
+    
+  ![Aryan's stat](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryansahu69-py&show_icons=true&theme=radical)
 
-
- ![shreya's GitHub stats](https://github-readme-stats.shion.dev/api?username=Aryansahu69-py&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
-![LeetCode Stats](https://leetcard.jacoblin.cool/Aryansahu69-py?theme=dark&font=Ubuntu%20Mono&ext=heatmap&align=center)
+  ![LeetCode Stats](https://leetcard.jacoblin.cool/Aryansahu69-py?theme=dark&font=Ubuntu%20Mono&ext=heatmap&align=center)
+  </div>
+  
 
 <br>
 <p align="center"><a href="mailto:lakhan9953@gmail.com"><img src="./assets/links/email.svg" alt="lakhan9953@gmail.com" height="28"></a> <a href="https://www.instagram.com/arxan._.sahu/"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.linkedin.com/in/aryan-sahu-13952637b"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
